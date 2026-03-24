@@ -1,0 +1,36 @@
+============================================================
+  SLEEP ANALYSIS SUMMARY
+============================================================
+Period:           Nov 01, 2025 → Dec 30, 2025
+Nights tracked:   60  (60 calendar days)
+
+-- DURATION ----------------------------------------
+Mean:             7.63 h
+Median:           7.76 h
+Std deviation:    0.80 h
+P10 / P90:        6.5h / 8.5h
+Longest:          Wed Nov 19, 2025  (9.4h, rating 5.0)
+Shortest:         Fri Dec 12, 2025  (6.1h, rating 2.5)
+
+-- QUALITY -----------------------------------------
+Mean rating:      2.77 / 5
+Std deviation:    1.17
+Best night:       Tue Nov 04, 2025  (7.2h, rating 5.0)
+Worst night:      Sun Nov 09, 2025  (9.0h, rating 0.8)
+
+-- STRUCTURE ---------------------------------------
+Avg deep sleep:   29.0%
+Avg cycles:       5.2
+Avg snoring:      4.1 min/night
+Avg noise:        0.1344
+Avg DEEP stage:   nan min
+Avg REM stage:    nan min
+Avg LIGHT stage:  nan min
+
+-- TOP TAGS ----------------------------------------
+  #dream                44
+  #laugh                38
+  #stress               37
+  #talk                 37
+  #caffeine             37
+  #home                 33

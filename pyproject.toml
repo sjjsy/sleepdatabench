@@ -1,0 +1,13 @@
+[project]
+name = "sleep-analysis"
+version = "0.1.0"
+description = "Sleep data analysis script"
+requires-python = ">=3.8"
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "scipy",
+]
