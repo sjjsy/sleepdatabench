@@ -103,8 +103,8 @@ Check:
 ├── pyproject.toml     # Dependency definitions
 ├── README.md
 ├── analyze.py
-├── data/              # Optional input data
-└── output/            # Generated outputs
+├── inputs/            # Your Sleep as Android export ZIPs
+└── outputs/           # Generated analysis outputs (pdf, txt)
 ```
 
 ### Dependencies

@@ -949,10 +949,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(
         description="Analyse a Sleep as Android ZIP export.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
-        epilog="Example:  python analyze.py sleep-export.zip --out ./reports",
+        epilog="Example:  python analyze.py inputs/sleep-export-20260324.zip --out ./outputs/20260324",
     )
     parser.add_argument("zip", help="Path to sleep-export.zip")
-    parser.add_argument("--out", default=".", help="Output directory (default: .)")
+    parser.add_argument("--out", default="./outputs", help="Output directory (default: ./outputs)")
     args = parser.parse_args()
 
     zip_path = Path(args.zip)
